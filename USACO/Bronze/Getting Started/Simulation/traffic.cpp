@@ -20,26 +20,8 @@ void solve(){
     pair<int,int> on={0,1000},none ={0,1000}, off={0,1000};
 
     for(int i=0;i<n;i++){
-        string s;
-        cin>>s;
-        int x,y;
-        cin>>x>>y;
-
-        if(s=="on"){
-            on.first = max(on.first,x);
-            on.second = min(on.second,y);
-        }
-        else if(s=="none"){
-            none.first = max(none.first,x);
-            none.second = min(none.second,y);
-        }
-        else if(s == "off"){
-            off.first = max(off.first,x);
-            off.second = min(off.second,y);
-        }
+        
     }
-    cout<<none.first-on.second<<" "<<none.second-on.first<<"\n";
-    cout<<none.first-off.second<<" "<<none.second-off.first<<"\n";
 }
 
 int main(){
